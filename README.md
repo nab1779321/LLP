@@ -9,7 +9,7 @@ This is the github for storing related functions, Shiny APP and codes for method
 - The reconstructed individual patient data of the IPASS trial can be downloaded in the R package AHSurv.
 
 # User Guide for Shiny APP of LLP Estimation and Graphical Display
-This Shiny application performs LLP estimation in RCTs using Kaplan Meier-based nonparametric and Cox model-based parametric methods with graphical display. The Shiny APP can be visited in [LLP R Shiny APP]{https://01a22d0c-b71d-8737-57b3-f63124a77771.share.connect.posit.cloud/}.
+This Shiny application performs LLP estimation in RCTs using Kaplan Meier-based nonparametric and Cox model-based parametric methods with graphical display. The Shiny APP can be visited in [LLP R Shiny APP](https://01a22d0c-b71d-8737-57b3-f63124a77771.share.connect.posit.cloud/).
 
 Under nonparametric method it provides:
 
